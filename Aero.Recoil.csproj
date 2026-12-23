@@ -7,7 +7,7 @@
     <TargetFramework>net472</TargetFramework>
     <AssemblyName>Aero.Recoil</AssemblyName>
     <RootNamespace>Aero.Recoil</RootNamespace>
-    <Version>0.1.0</Version>
+    <Version>0.1.1</Version>
     <Product>Aero.Recoil</Product>
     <AssemblyTitle>Aero.Recoil</AssemblyTitle>
     <Description>Recoil overhaul for SPT: aim kick, muzzle control, separate long gun and pistol recoil, head shake and camera push.</Description>

@@ -7,7 +7,10 @@ using BepInEx.Logging;
 
 namespace Aero.Recoil
 {
-    [BepInPlugin("aero.recoil", "Aero.Recoil", "0.1.0")]
+    [BepInPlugin("aero.recoil", "Aero.Recoil", "0.1.1")]
+    // Stance Overhaul moves the gun in a patch on Spring.Get. The runtime inlines that method into the two methods patched here,
+    // so its patch only takes effect when it is applied first.
+    [BepInDependency("com.fontaine.spt-stance-overhaul", BepInDependency.DependencyFlags.SoftDependency)]
     public class Plugin : BaseUnityPlugin
     {
         internal static ManualLogSource Log;
@@ -55,7 +58,7 @@ namespace Aero.Recoil
             new PistolKickRecordPatch().Enable();
             new PistolAimCameraPatch().Enable();
 
-            Log.LogInfo("Aero.Recoil v0.1.0 loaded");
+            Log.LogInfo("Aero.Recoil v0.1.1 loaded");
         }
     }
 }
